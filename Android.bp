@@ -1,0 +1,14 @@
+soong_namespace {
+    imports: [
+        "hardware/interfaces",
+        "hardware/libhardware",
+        "hardware/google/graphics",
+        "hardware/google/audio",
+        "external/minigbm",
+        "external/mesa3d",
+        "external/angle",
+        "external/drm",
+        "frameworks/native",
+        "frameworks/av",
+    ],
+}
